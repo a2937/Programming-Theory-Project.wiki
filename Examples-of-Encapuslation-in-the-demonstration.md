@@ -1,0 +1,1 @@
+The Color is stored as a property with a private field holding the real value. 
